@@ -21,6 +21,14 @@ export const galleryConfig: GalleryConfig = {
 			date: "2026-01-01",
 			tags: ["崩坏星穹铁道", "流萤"],
 		},
+		{
+			id: "满穗-2026",
+			name: "挚爱满穗",
+			description: "愿天下再无饿殍",
+			location: "明末饿殍千里行",
+			date: "2026-5-10",
+			tags: ["明末饿殍千里行", "满穗"],
+		},
 	],
 
 	// 瀑布流最小列宽(px)，浏览器根据容器宽度自动计算列数，默认 240
