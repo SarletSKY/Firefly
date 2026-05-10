@@ -50,6 +50,30 @@ image: ./images/满穗.png
 ### 三、虚拟高度网格(真实位移)[以第三人称模式演示]
 1.   首先将ue工程项目设置的启用虚拟纹理支持给**打开**
 ![Ue项目设置](./images/Ue/openland/openland8.png)
-2.   打开插件，将Editor Scripting Utilities的插件打开，确保能使用蓝图脚本；并下载virtual  heightfield mesh插件
+2.   打开插件，将**Editor Scripting Utilities**的插件打开，确保能使用蓝图脚本；并下载**virtual  heightfield mesh**插件
 ![](./images/Ue/openland/openland9.png)
 ![Ue插件设置](./images/Ue/openland/openland10.png)
+3.  执行**OpenLand_RVT_Widget**编辑控件工具,之后点击Add RVT Support,在场景自动生成**RVT_Volume_Height**和**RVT_Volume_Material**。
+![OpenLand_RVT_Widget](./images/Ue/openland/openland11.png)
+4.  对**RVT_Volume_Height**和**RVT_Volume_Material**进行配置虚拟纹理
+![RVT_Volume_Height](./images/Ue/openland/openland12.png)
+![RVT_Volume_Material](./images/Ue/openland/openland13.png)
+5.  对Landscape材质修改成虚拟高度的材质模式
+![Landscape材质修改](./images/Ue/openland/openland14.png)
+6.  正常第5步操作完在landscape的细节里，**在虚拟纹理中绘制**会加入两个。如下图。
+![landscape虚拟纹理](./images/Ue/openland/openland15.png)
+7.  执行**OpenLand_HF_Mesh_Widget**编辑控件工具,之后点击Add HF Mesh Support,在场景自动生成**Virtual_HF_Mesh**
+![OpenLand_HF_Mesh_Widget](./images/Ue/openland/openland16.png)
+8.  将生成的Virtual_HF_Mesh，细节添加前面生成的RVT_Volume_Height。
+![Virtual_HF_Mesh细节配置](./images/Ue/openland/openland17.png)
+9.  再次点击Landscape，将细节中的**在主通道中绘制**改成**从不Never**
+![Virtual_HF_Mesh细节配置](./images/Ue/openland/openland18.png)
+10. 如果希望脚陷入到地形里的话，调整**height**的数值陷入的深度。需要改下材质如下图：
+![landscape材质修改](./images/Ue/openland/openland19.png)
+![效果](./images/Ue/openland/openland20.png)
+11. 如果还要增加landscape和人物脚之间的偏移值，可以添加一个变量去调整
+![增加高度偏移](./images/Ue/openland/openland21.png)
+
+## Ai群集脚印交互
+
+> 只需修改
