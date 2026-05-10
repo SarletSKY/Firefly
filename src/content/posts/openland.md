@@ -5,7 +5,7 @@ pinne: true
 description: 关于UE雪地场景的交互系统。
 tags: [Ue, OpenLand]
 category: UE
-draft: true
+draft: false
 image: ./images/满穗.png
 ---
 
@@ -50,5 +50,6 @@ image: ./images/满穗.png
 ### 三、虚拟高度网格(真实位移)[以第三人称模式演示]
 1.   首先将ue工程项目设置的启用虚拟纹理支持给**打开**
 ![Ue项目设置](./images/Ue/openland/openland8.png)
-2.   打开插件，将Editor Scripting Utilities的插件打开，确保能使用蓝图脚本
-![Ue插件设置](./images/Ue/openland/openland9.png)
+2.   打开插件，将Editor Scripting Utilities的插件打开，确保能使用蓝图脚本；并下载virtual  heightfield mesh插件
+![](./images/Ue/openland/openland9.png)
+![Ue插件设置](./images/Ue/openland/openland10.png)
