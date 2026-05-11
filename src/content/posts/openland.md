@@ -47,7 +47,7 @@ image: ./images/满穗.png
 5.   并将该组件附加在骨骼网格体下，搭建两个该组件，一个左脚，一个右脚，可以设置在如果的骨骼插槽下。也可也设置脚印的大小和跟地面交互的高度。
 ![OpenLand_DeformComponent完整配置图](./images/Ue/openland/openland7.png)
 
-### 三、虚拟高度网格(真实位移)
+### 三、虚拟高度网格(真实的位移)
 1.   首先将ue工程项目设置的启用虚拟纹理支持给**打开**
 ![Ue项目设置](./images/Ue/openland/openland8.png)
 2.   打开插件，将**Editor Scripting Utilities**的插件打开，确保能使用蓝图脚本；并下载**virtual  heightfield mesh**插件
