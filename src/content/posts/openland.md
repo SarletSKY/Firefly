@@ -23,9 +23,9 @@ image: ./images/满穗.png
 
 ## OpenLand的使用
 
-该工程分为三个模式：**第一人称模式、ai群集模式、手k模式**
+该工程可用于：**第一人称模式、ai群集模式、手k模式**
 
-### 一、简单使用(假位移)[以第三人称模式演示]
+### 一、简单使用(假位移)
 
 1.  在/OpenLand/Blueprints/Deform下的**OpenLand_DeformManager**蓝图文件丢到场景下
 2.  修改自己工程下Landscape的材质；选择到母材质。
@@ -38,7 +38,7 @@ image: ./images/满穗.png
 5. 确保**OpenLand_DeformManager**细节下的Follow Player Character必须打开
 ![OpenLand_DeformManager的细节](./images/Ue/openland/openland5.png)
 
-### 二、脚印式交互(假位移)[以第三人称模式演示]
+### 二、脚印式交互(假位移)
 1.   同第一个方式的前四步一致
 2.   **OpenLand_DeformManager**细节下的**Follow Player Character**关闭
 3.   创建actor蓝图类(推荐使用ue第三人称的蓝图，创建子类)，并设置自己需要的人物骨骼网格体。【无需写任何蓝图功能】
@@ -47,7 +47,7 @@ image: ./images/满穗.png
 5.   并将该组件附加在骨骼网格体下，搭建两个该组件，一个左脚，一个右脚，可以设置在如果的骨骼插槽下。也可也设置脚印的大小和跟地面交互的高度。
 ![OpenLand_DeformComponent完整配置图](./images/Ue/openland/openland7.png)
 
-### 三、虚拟高度网格(真实位移)[以第三人称模式演示]
+### 三、虚拟高度网格(真实位移)
 1.   首先将ue工程项目设置的启用虚拟纹理支持给**打开**
 ![Ue项目设置](./images/Ue/openland/openland8.png)
 2.   打开插件，将**Editor Scripting Utilities**的插件打开，确保能使用蓝图脚本；并下载**virtual  heightfield mesh**插件
@@ -74,6 +74,4 @@ image: ./images/满穗.png
 11. 如果还要增加landscape和人物脚之间的偏移值，可以添加一个变量去调整
 ![增加高度偏移](./images/Ue/openland/openland21.png)
 
-## Ai群集脚印交互
 
-> 只需修改
