@@ -19,3 +19,10 @@ comment: true
 - ### filpbook  翻书动画
 
 ![filpbook](./images/Ue/ue_material/ue_material2.png)
+
+- ### 混合材质
+
+![混合材质](./images/Ue/ue_material/ue_material3.png)
+
+[id]: https://www.bilibili.com/video/BV19z4y147bW?spm_id_from=333.788.videopod.episodes&vd_source=f94d4bf18cdeffb2dafce8145a67c803&p=6  "大佬的视频"
+> 视频地址： [学习大佬的视频][id]
