@@ -13,7 +13,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "绯色の空",
 
 	// 站点 URL
-	site_url: "https://firefly.1359630961.workers.dev/",
+	site_url: "https://blogcrimsonsky.com/",
 
 	// 站点描述
 	description:

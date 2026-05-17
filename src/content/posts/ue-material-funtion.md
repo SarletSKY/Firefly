@@ -13,4 +13,6 @@ image: ./images/遐蝶.jpg
 | 材质函数 | 作用 | 
 |:------:|:------:|
 |swizzle   |交换坐标轴XYZ-->YXZ     |
-|ddd   |eee     |
+|flipbook   |图片序列帧播放     |
+|Frac  |只留数值的小数     |
+|Floor  |四舍五入     |
